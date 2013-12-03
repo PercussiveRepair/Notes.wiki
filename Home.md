@@ -3,7 +3,7 @@ Welcome to the vimnotes wiki! Generic note on my Vim usage. Will organise more a
 **get current filename**
 `:echo @%`
 
-**Search and replace to find eg -s pE4ja+MbkFYtff2HysrEre+mu+kckKEuKi1Y1Jpp (aws secret key) and replace with -s <secret>**
+**Search and replace to find eg -s pE4ja+MbkFYtff2HysrEre+mu+kckKEuKi1Y1Jpp (aws secret key) and replace with -s \<secret\>**
 `:%s/\-s [+/\a-zA-Z0-9]\+/-s <secret>/gc`
 
 **mkdir for current file when parent dirs don't exist**
