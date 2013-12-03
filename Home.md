@@ -1,4 +1,4 @@
-Welcome to the vimnotes wiki! Generic note on my Vim usage.
+Welcome to the vimnotes wiki! Generic note on my Vim usage. Will organise more as necessary.
 
 ### get current filename
 :echo @%
