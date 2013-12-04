@@ -3,8 +3,8 @@ Welcome to the vimnotes wiki! Generic note on my Vim usage. Will organise more a
 **get current filename**
 `:echo @%`
 
-**Match any word in a search string**
-`$crud->set_subject('.*'); ` finds `$crud->set_subject('<anyword>');`
+**Match any characters in a search string**
+`$crud->set_subject('.*'); ` finds `$crud->set_subject('<any characters here>');`
 
 **Search and replace to find eg -s pE4ja+MbkFYtff2HysrEre+mu+kckKEuKi1Y1Jpp (aws secret key) and replace with -s \<secret\>**
 `:%s/\-s [+/\a-zA-Z0-9]\+/-s <secret>/gc`
