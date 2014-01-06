@@ -4,7 +4,7 @@ Welcome to the vimnotes wiki! Generic note on my Vim usage. Will organise more a
 `:echo @%`
 
 **To highlight all search matches, set the following option:**
-:set hlsearch
+`:set hlsearch`
 
 **Match any characters in a search string**
 `$crud->set_subject('.*'); ` finds `$crud->set_subject('<any characters here>');`
