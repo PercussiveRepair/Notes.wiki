@@ -26,3 +26,7 @@ Welcome to the vimnotes wiki! Generic note on my Vim usage. Will organise more a
 `:nnoremap + /\w\+_<CR>`
 - Remaps _ to macro through the word (using keyboard commands) and replace underscores with spaces and Capitalise the following word.  
 `:nnoremap _ ~f_xi<Space><Esc>l~f_xi<Space><Esc>l~f_xi<Space><Esc>l~f_xi<Space><Esc>`
+
+** To insert time-stamp in a file**
+Exit from edit mode and type:
+`:r! date`
