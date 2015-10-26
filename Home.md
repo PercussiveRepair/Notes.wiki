@@ -17,7 +17,7 @@ Welcome to the vimnotes wiki! Generic notes on my Vim usage. Will organise more 
 `:%s/\-s [+/\a-zA-Z0-9]\+/-s <secret>/gc`
 
 **mkdir for current file when parent dirs don't exist**
-`:mkdir -p %:h`
+`:!mkdir -p %:h`
 
 **convert tabs to 2 spaces by these commands** `:set tabstop=2 expandtab` and then `:retab`
 
