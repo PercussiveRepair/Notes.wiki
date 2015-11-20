@@ -1,5 +1,15 @@
 Welcome to the vimnotes wiki! Generic notes on my Vim usage. Will organise more as necessary.
 
+**Shortcuts**
+di" delete inside quotes (also use other symbols {'( etc)
+ci" change inside quotes - as above but leaves you in insert mode
+da" delete including quotes
+ya" yank including quotes
+^ start of line
+$ end of line
+gqq split line on spaces
+shift-j combine line and next
+
 **get current filename**
 `:echo @%`
 
@@ -30,3 +40,11 @@ Welcome to the vimnotes wiki! Generic notes on my Vim usage. Will organise more 
 **To insert time-stamp in a file**
 Exit from edit mode and type:
 `:r! date`
+
+**Insert before block**
+Ctrl-v for visual block mode
+select block 
+shift-i for blcok insert
+type insert text
+esc from insert mode
+text will be inserted
