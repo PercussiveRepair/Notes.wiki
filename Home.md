@@ -1,21 +1,14 @@
 Welcome to the vimnotes wiki! Generic notes on my Vim usage. Will organise more as necessary.
 
 **Shortcuts**
-di" delete inside quotes (also use other symbols {'( etc)
-
-ci" change inside quotes - as above but leaves you in insert mode
-
-da" delete including quotes
-
-ya" yank including quotes
-
-^ start of line
-
-$ end of line
-
-gqq split line on spaces
-
-shift-j combine line and next
+di" delete inside quotes (also use other symbols {'( etc)  
+ci" change inside quotes - as above but leaves you in insert mode  
+da" delete including quotes  
+ya" yank including quotes  
+^ start of line  
+$ end of line  
+gqq split line on spaces  
+shift-j combine line and next  
 
 **get current filename**
 `:echo @%`
