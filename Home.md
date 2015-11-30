@@ -48,3 +48,7 @@ shift-i for blcok insert
 type insert text
 esc from insert mode
 text will be inserted
+
+**vimdiff**
+colourised diff in vim:
+vimdiff file1 file2 
