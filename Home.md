@@ -42,12 +42,12 @@ Exit from edit mode and type:
 `:r! date`
 
 **Insert before block**
-Ctrl-v for visual block mode
-select block 
-shift-i for blcok insert
-type insert text
-esc from insert mode
-text will be inserted
+*Ctrl-v for visual block mode
+*select block 
+*shift-i for blcok insert
+*type insert text
+*esc from insert mode
+*text will be inserted
 
 **vimdiff**
 colourised diff in vim:
