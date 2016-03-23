@@ -20,7 +20,7 @@ To edit a file being viewed with less pager, press v. You will have the file for
 `-v` exclude  
 `-A x/-B x/-C x` show x lines after/before/before & after  
 
-**20 largest files on disk  **
+**20 largest files on disk**  
 `sudo du / -h | sort -hr | head -20`  
 
 **Repeat command**  
