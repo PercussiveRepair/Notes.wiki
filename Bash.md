@@ -29,9 +29,9 @@ use `--differences` to get visual cues of changes in output
 
 **hiera / eyaml**   
 edit file  
-eyaml edit -n gpg <filename>.yaml  
+`eyaml edit -n gpg <filename>.yaml`  
 encrypt string  
-eyaml encrypt -n gpg  -s <string> --gpg-always-trust --gpg-recipients-file path_to_recipient_file  
+`eyaml encrypt -n gpg  -s <string> --gpg-always-trust --gpg-recipients-file path_to_recipient_file`  
 
 **gpg**  
 `gpg -e --trust-model always -r <recipient name> <filename>`  
