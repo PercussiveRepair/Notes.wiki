@@ -1,5 +1,3 @@
-Welcome to the vimnotes wiki! Generic notes on my Vim usage. Will organise more as necessary.
-
 **Shortcuts**  
 `di"` delete inside quotes (also use other symbols {'( etc)  
 `ci"` change inside quotes - as above but leaves you in insert mode  
