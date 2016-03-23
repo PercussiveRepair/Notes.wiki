@@ -8,7 +8,7 @@
 `Ctrl-l` Clear the screen, reprinting the current line at the top.  
 `cd -` Back to previous directory  
 
-**history commands **
+**history commands**  
 `!mysql:p` - search history for last commnad starting mysql and print it. Up arrow then repeats it.  
 `!$` use end of previous command option with new command e.g. grep -r test compliance.log; vi !$ gives vi compliance.log  
 `!^` use previous arguments e.g. grep -r test compliance.log; vi !^ gives vi -r  
