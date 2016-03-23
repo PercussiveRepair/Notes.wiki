@@ -10,8 +10,8 @@
 
 **history commands**  
 `!mysql:p` - search history for last commnad starting mysql and print it. Up arrow then repeats it.  
-`!$` use end of previous command option with new command e.g. grep -r test compliance.log; vi !$ gives vi compliance.log  
-`!^` use previous arguments e.g. grep -r test compliance.log; vi !^ gives vi -r  
+`!$` use end of previous command option with new command e.g. `grep -r test compliance.log; vi !$ gives vi compliance.log`  
+`!^` use previous arguments e.g. `grep -r test compliance.log; vi !^ gives vi -r`  
 See also http://samrowe.com/wordpress/advancing-in-the-bash-shell/  
 
 To edit a file being viewed with less pager, press v. You will have the file for edit under $EDITOR:  
