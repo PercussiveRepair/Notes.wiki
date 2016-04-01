@@ -27,7 +27,7 @@
 **mkdir for current file when parent dirs don't exist**
 `:!mkdir -p %:h`
 
-**convert tabs to 2 spaces by these commands** `:set tabstop=2 expandtab` and then `:retab`
+**convert tabs to 2 spaces by these commands** `:set tabstop=2 expandtab shiftwidth=2` and then `:retab`
 
 **Replace Underscore_strings with Title Case Strings**
 - Remaps the + to find words with underscores in:
