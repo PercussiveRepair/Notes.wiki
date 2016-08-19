@@ -36,7 +36,7 @@ encrypt string
 **gpg**  
 `gpg -e --trust-model always -r <recipient name> <filename>`  
 `gpg -d <filename> > <decrypted filename>`  
-`gpg --fingerprint | grep -A1 fing | sed -e 's/ *//g'` (gets fingerprints without spaces for use in recipients file  
+`gpg --fingerprint | grep -A1 fing | sed -e '/^--$/d' -e 's/Key fingerprint =//g' -e 's/ *//g' -e ':a' -e 'N' -e 's/\nuid/ \# /g' | tr -s '  '` (gets fingerprints without spaces for use in recipients file  
 
 **ssh**  
 `-o StrictHostKeyChecking=no`  
