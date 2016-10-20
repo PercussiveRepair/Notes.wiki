@@ -50,3 +50,6 @@ Exit from edit mode and type:
 **vimdiff**
 colourised diff in vim:
 vimdiff file1 file2 
+
+**sudo save**
+`:w !sudo tee %`
