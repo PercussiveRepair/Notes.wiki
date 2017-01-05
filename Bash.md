@@ -42,6 +42,7 @@ encrypt string
 `-o StrictHostKeyChecking=no`  
 
 **trim string by delimiter**
+
     mytext="xAxBxAxBx"
     echo ${mytext#*A}    # will print: xBxAxBx
     echo ${mytext##*A}   # will print: xBx
