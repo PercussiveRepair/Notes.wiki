@@ -40,3 +40,11 @@ encrypt string
 
 **ssh**  
 `-o StrictHostKeyChecking=no`  
+
+**trim string by delimiter**
+    mytext="xAxBxAxBx"
+    echo ${mytext#*A}    # will print: xBxAxBx
+    echo ${mytext##*A}   # will print: xBx
+    echo ${mytext%B*}    # will print: xAxBxAx
+    echo ${mytext%%B*}   # will print: xAx
+    echo ${mytext%%C*}   # will print: xAxBxAxBx
